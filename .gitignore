@@ -1,0 +1,11 @@
+build/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.tar.gz
+__pycache__/
+Lizenzen/picorv32/picorv32.v
+Lizenzen/picorv32/COPYING
+Lizenzen/picorv32/COMMIT
